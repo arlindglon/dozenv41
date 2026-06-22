@@ -1,0 +1,20 @@
+# XGBoost Roulette AI Prediction Service — Python dependencies
+# ============================================================
+# IMPORTANT: These packages require pre-built wheels.
+# Use Python 3.11, 3.12, or 3.13 (STABLE versions).
+# Python 3.14+ / beta versions do NOT have wheels yet and will fail to install.
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# If you have multiple Python versions, use the py launcher:
+#   py -3.12 -m pip install -r requirements.txt
+# ============================================================
+
+xgboost>=2.0.0
+flask>=3.0.0
+flask-cors>=4.0.0
+numpy>=1.26.0,<2.3
+scikit-learn>=1.4.0
+requests>=2.31.0
+psycopg2-binary>=2.9.9
